@@ -25,6 +25,11 @@ go run ./examples/list
 
 This List example is read-only: no account creation or trades. 
 
+To learn response handling without credentials, run `go run ./examples/list-status`.
+It exercises six local result cases. [Read-only response check](docs/read-only-check.md)
+explains why `err == nil` alone does not establish success and documents the
+separate, explicit `--live` option for one List request.
+
 ## Authentication
 
 Every SDK call sends `ApiKey` (`apikey` in gRPC metadata). The gRPC body also carries `user_key`; the header does not replace it. `TRIAL` is not an owner key. Read the [verified transport contract](https://metarpc.github.io/GoCopier/authentication/).

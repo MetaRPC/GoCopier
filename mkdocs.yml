@@ -53,6 +53,7 @@ nav:
   - Get started:
       - First request: quickstart.md
       - Authentication: authentication.md
+      - Read-only response check: read-only-check.md
       - Copier lifecycle: lifecycle.md
       - Lifecycle recipes: recipes.md
   - Build:
