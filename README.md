@@ -13,6 +13,10 @@ Authenticate, configure a master–follower relationship, inspect its state, pau
 
 </details>
 
+## Install in a Go application
+
+In an existing Go module, run `go get github.com/MetaRPC/GoCopier/copier@latest`. A successful call can still contain an application error. [See the response example](copier/example_list_test.go) to distinguish an empty list from a failed lookup.
+
 ## Install from source
 
 Requires Go 1.21+.
@@ -23,6 +27,8 @@ cd GoCopier
 go mod download
 go test ./...
 ```
+
+For a credential-free check, run `go test ./copier -run '^ExampleCopierService_List$'` from the repository root. [Try the sizing exercise in 16 languages](https://github.com/MetaRPC/MetaRPC/tree/main/copier-lab) before configuring a demo pair.
 
 ## First request
 
